@@ -1,0 +1,40 @@
+Package: neuroexplore
+Title: Interactive Neuroimaging Cluster Exploration
+Version: 0.0.0.9000
+Authors@R: 
+    person("Bradley", "Buchsbaum", , "brad.buchsbaum@gmail.com", role = c("aut", "cre"))
+Description: Interactive tools for exploring thresholded neuroimaging
+    statistical maps, parcel annotations, and design-aligned signal summaries.
+    Provides a Shiny-based cluster explorer with parcel-level brain views,
+    projected overlays, and plugin-based analysis hooks.
+License: MIT
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends:
+    R (>= 4.1.0)
+Imports:
+    assertthat,
+    dplyr,
+    DT,
+    ggiraph,
+    ggplot2,
+    memoise,
+    methods,
+    neuroatlas,
+    neuroim2,
+    neurosurf,
+    scales,
+    scico,
+    shiny,
+    tibble,
+    tools,
+    utils
+Suggests:
+    htmltools,
+    jsonlite,
+    testthat (>= 3.0.0)
+Remotes:
+    bbuchsbaum/neuroatlas,
+    bbuchsbaum/neurosurf
+Config/testthat/edition: 3
